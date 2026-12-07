@@ -1,0 +1,7 @@
+# Visual Studio gecici dosyalari
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.pdb
